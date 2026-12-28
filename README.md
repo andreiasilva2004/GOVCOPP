@@ -29,7 +29,7 @@ Quais dos tópicos identificados através de NMF apresentam uma distribuição t
 
 O dashboard utiliza ficheiros CSV contendo os resultados das análises realizadas em Python. A base de dados original não é disponibilizada neste repositório.
 
-## Autoras — Grupo 4
+## Autoras — Grupo 3
 
 - Andreia Silva (134896)
 - Lesiley Lima (130478)
