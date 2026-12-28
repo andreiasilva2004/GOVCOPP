@@ -1,0 +1,15 @@
+﻿N_topicos,Topico_titulo,Termos_titulo,Classificacao_titulo,Topico_resumo,Termos_resumo,Classificacao_resumo,Percentagem_publicacoes,Mesma_classificacao
+6,T1,"review, literature, literature review, systematic, systematic literature",específico,T1,"review, technology, literature, systematic, literature review",específico,60.08771929824562,True
+6,T2,"case, portugal, portuguese, management, impact",transversal,T3,"performance, firm, financial, relationship, influence",específico,37.1313672922252,False
+6,T3,"education, higher, higher education, institution, education institution",específico,T5,"education, student, higher education, higher, institution",intermédio,80.0,False
+6,T4,"tourism, wine, experience, wine tourism, destination",intermédio,T2,"tourism, tourist, destination, experience, wine",específico,75.42372881355932,False
+6,T5,"sustainable, development, sustainable development, city, smart",intermédio,T6,"policy, economic, public, european, development",intermédio,32.98429319371728,True
+6,T6,"intelligence, artificial, artificial intelligence, chain, supply",específico,T1,"review, technology, literature, systematic, literature review",específico,38.0,True
+8,T1,"review, literature, literature review, systematic, systematic literature",específico,T8,"review, literature, systematic, literature review, database",específico,60.37735849056604,True
+8,T2,"portuguese, impact, performance, innovation, covid19",intermédio,T3,"financial, firm, performance, company, effect",intermédio,31.38121546961326,True
+8,T3,"education, higher, higher education, institution, education institution",específico,T5,"education, student, higher education, higher, institution",intermédio,78.03468208092485,False
+8,T4,"tourism, wine, experience, wine tourism, destination",intermédio,T2,"tourism, tourist, destination, wine, experience",específico,68.87254901960785,False
+8,T5,"sustainable, development, sustainable development, city, smart",intermédio,T6,"policy, public, social, local, urban",intermédio,30.87248322147651,True
+8,T6,"intelligence, artificial, artificial intelligence, chain, supply",específico,T1,"technology, process, management, system, data",específico,40.7185628742515,True
+8,T7,"portugal, case, case portugal, policy, region",transversal,T6,"policy, public, social, local, urban",intermédio,33.41836734693877,False
+8,T8,"management, knowledge, knowledge management, system, process",intermédio,T1,"technology, process, management, system, data",específico,34.335839598997495,False

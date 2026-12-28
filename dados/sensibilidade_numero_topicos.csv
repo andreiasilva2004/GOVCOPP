@@ -1,0 +1,17 @@
+﻿Fonte,Tópico (8),Termos principais (8),Classificação (8),Tópico (6) mais próximo,Semelhança,Classificação (6),Mantém classificação
+Títulos,T1,"review, literature, literature review, systematic, systematic literature",específico,T1,1.0,específico,True
+Títulos,T2,"portuguese, impact, performance, innovation, covid19",intermédio,T2,0.82,transversal,False
+Títulos,T3,"education, higher, higher education, institution, education institution",específico,T3,1.0,específico,True
+Títulos,T4,"tourism, wine, experience, wine tourism, destination",intermédio,T4,0.99,intermédio,True
+Títulos,T5,"sustainable, development, sustainable development, city, smart",intermédio,T5,1.0,intermédio,True
+Títulos,T6,"intelligence, artificial, artificial intelligence, chain, supply",específico,T6,0.99,específico,True
+Títulos,T7,"portugal, case, case portugal, policy, region",transversal,T2,0.54,transversal,True
+Títulos,T8,"management, knowledge, knowledge management, system, process",intermédio,T2,0.45,transversal,False
+Resumos,T1,"technology, process, management, system, data",específico,T1,0.8,específico,True
+Resumos,T2,"tourism, tourist, destination, wine, experience",específico,T2,0.99,específico,True
+Resumos,T3,"financial, firm, performance, company, effect",intermédio,T3,0.84,específico,False
+Resumos,T4,"energy, biomass, environmental, production, emission",específico,T4,0.99,específico,True
+Resumos,T5,"education, student, higher education, higher, institution",intermédio,T5,1.0,intermédio,True
+Resumos,T6,"policy, public, social, local, urban",intermédio,T6,0.98,intermédio,True
+Resumos,T7,"consumer, brand, satisfaction, customer, relationship",específico,T3,0.74,específico,True
+Resumos,T8,"review, literature, systematic, literature review, database",específico,T1,0.77,específico,True

@@ -1,0 +1,29 @@
+﻿Fonte,N_topicos,Topico,Termos_principais,Interpretacao_tematica
+Títulos,6,T1,"review, literature, literature review, systematic, systematic literature, systematic review, marketing, bibliometric, agenda, smart",Revisão da literatura
+Títulos,6,T2,"case, portugal, portuguese, management, impact, covid19, performance, knowledge, company, innovation",Estudos de caso em Portugal e gestão
+Títulos,6,T3,"education, higher, higher education, institution, education institution, learning, student, digital, education student, accounting",Educação e ensino superior
+Títulos,6,T4,"tourism, wine, experience, wine tourism, destination, tourist, perspective, heritage, rural, tourism experience",Turismo e enoturismo
+Títulos,6,T5,"sustainable, development, sustainable development, city, smart, technology, entrepreneurship, challenge, smart city, goal",Desenvolvimento sustentável e cidades
+Títulos,6,T6,"intelligence, artificial, artificial intelligence, chain, supply, supply chain, biomass, management, business, residual",Inteligência artificial e cadeias de abastecimento
+Títulos,8,T1,"review, literature, literature review, systematic, systematic literature, systematic review, marketing, bibliometric, agenda, smart",Revisão da literatura
+Títulos,8,T2,"portuguese, impact, performance, innovation, covid19, company, financial, european, social, role","Contexto português, impacto e desempenho"
+Títulos,8,T3,"education, higher, higher education, institution, education institution, learning, student, digital, education student, challenge",Educação e ensino superior
+Títulos,8,T4,"tourism, wine, experience, wine tourism, destination, perspective, tourist, rural, tourism experience, heritage",Turismo e enoturismo
+Títulos,8,T5,"sustainable, development, sustainable development, city, smart, technology, smart city, goal, entrepreneurship, development goal",Desenvolvimento sustentável e cidades
+Títulos,8,T6,"intelligence, artificial, artificial intelligence, chain, supply, supply chain, biomass, business, residual, residual biomass",Inteligência artificial e cadeias de abastecimento
+Títulos,8,T7,"portugal, case, case portugal, policy, region, local, tourist, cultural, food, region portugal",Casos em Portugal e políticas regionais
+Títulos,8,T8,"management, knowledge, knowledge management, system, process, human, project, information, management system, data",Gestão do conhecimento
+Resumos,6,T1,"review, technology, literature, systematic, literature review, digital, management, intelligence, business, data",Revisão da literatura e tecnologia
+Resumos,6,T2,"tourism, tourist, destination, experience, wine, cultural, visitor, heritage, wine tourism, travel",Turismo e experiências turísticas
+Resumos,6,T3,"performance, firm, financial, relationship, influence, company, effect, factor, positive, data",Desempenho empresarial e financeiro
+Resumos,6,T4,"energy, biomass, chain, production, environmental, supply, emission, waste, supply chain, cost","Energia, biomassa e produção"
+Resumos,6,T5,"education, student, higher education, higher, institution, learning, skill, university, education institution, teaching",Educação e ensino superior
+Resumos,6,T6,"policy, economic, public, european, development, social, local, sustainable, innovation, country",Políticas públicas e desenvolvimento económico
+Resumos,8,T1,"technology, process, management, system, data, company, digital, intelligence, organization, decision","Tecnologia, processos e gestão"
+Resumos,8,T2,"tourism, tourist, destination, wine, experience, cultural, visitor, wine tourism, heritage, travel",Turismo e experiências turísticas
+Resumos,8,T3,"financial, firm, performance, company, effect, country, portuguese, period, market, factor",Desempenho financeiro e empresarial
+Resumos,8,T4,"energy, biomass, environmental, production, emission, renewable, chain, carbon, waste, residual","Energia, biomassa e ambiente"
+Resumos,8,T5,"education, student, higher education, higher, institution, learning, skill, university, education institution, teaching",Educação e ensino superior
+Resumos,8,T6,"policy, public, social, local, urban, development, city, economic, sustainable, european",Políticas públicas e questões sociais
+Resumos,8,T7,"consumer, brand, satisfaction, customer, relationship, marketing, intention, loyalty, influence, perceived",Comportamento e satisfação do consumidor
+Resumos,8,T8,"review, literature, systematic, literature review, database, scopus, bibliometric, topic, science, systematic literature",Revisão sistemática da literatura
